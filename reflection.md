@@ -20,7 +20,7 @@ The modifications significantly improved noise robustness: VAD accuracy at -5 dB
 The best model demonstrates 12.0% VAD improvement and 1.0% RPA gain at -5 dB SNR, with superior clean-condition accuracy, representing a 28.9% increase in voicing detection rate.
 
 ## Repo Link
-[GitHub Repository](https://github.com/xlz1047/NanoPitch-ClassLeaderboard)
+[GitHub Repository](https://github.com/xlz1047/NanoPitch)
 
 ## Screenshots/Data
 
